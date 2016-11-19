@@ -1,5 +1,5 @@
-We hope you are able to continue printing with more reliable firmware.
+I have created this firmware, since I needed it. I continue to improve on this firmware (adding more features, optimizing other features and settings), and will also offer support on it (through the Wanhao Google Group). All of this takes a lot of time and effort.
 
-Creating this firmware took a very long time and maintaining it to continue working with the latest Repetier firmware and Arduino IDE will continue to require a lot of time. We also provide support for this firmware free of charge. Should you wish to make a donation to keep this work going, please feel free using the button.
+If this firmware or my support helps you in any way, please considder a small donation.
 
 [![](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=872QV2XANTMME)
