@@ -3,6 +3,7 @@ In the Quick Settings menu, you will find an option "Change Filament" - here is 
 **Very Important:** Your nozzle needs to be heated for this to work. If you want to change filament before starting a print, use a Preheat option first, and wait for the temperature to become hot enough.
 
 Based on the firmware documentation, it will do the following:
+
 1. Perform a short retract of distance set in FILAMENTCHANGE_SHORTRETRACT (currently at 8mm)
 2. Move to the Filament change position (currently X:0, Y:0, Z:+2)
 3. Perform a long retract of distance set in FILAMENTCHANGE_LONGRETRACT (currently at 500mm) - sine this is a bowden extruder, it can be very long.
