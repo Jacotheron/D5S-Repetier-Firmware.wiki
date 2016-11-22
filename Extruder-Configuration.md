@@ -8,7 +8,7 @@ Settings with 'EEPROM' in their descriotion can be updated by Repetier Host, in 
         * 1 is a Thermistor (as the recommended upgrade).
         * 100 is the thermocouple the D5 comes with.
 * EXT0_STEPS_PER_MM
-    * Current Value: 310
+    * Current Value: 320
     * Description: The number of steps the extruder stepper motor should move to push 1mm of filament through the pipe. EEPROM.
 * EXT0_MAX_FEEDRATE
     * Current Value: 50
@@ -17,7 +17,7 @@ Settings with 'EEPROM' in their descriotion can be updated by Repetier Host, in 
     * Current value: 20
     * Description: Feedrate from halted extruder in mm/s. EEPROM
 * EXT0_MAX_ACCELERATION
-    * Current Value: 5000
+    * Current Value: 3000
     * Description: Acceleration in mm/s^2. EEPROM
 * EXT0_HEAT_MANAGER
     * Current Value: 1
@@ -54,5 +54,5 @@ The reason for decoupling settings are simple: to detect if the temperature sens
     * Current Value: 1
     * Description: Minimum temp. rise we expect after the set duration of full heating is over. Always keep a good safety margin to get no false positives. If your period is e.g. 10 seconds because at startup you already need 7 seconds until heater starts to rise temp. for sensor then you have 3 seconds of increased heating to reach 1°C.
 * EXT0_DECOUPLE_TEST_PERIOD
-    * Current Value: 20000
+    * Current Value: 30000
     * Description: Time in ms between a heater action and test of success. Must be more than time between turning heater on and first temperature rise (DECOUPLING_TEST_MIN_TEMP_RISE)! 0 will disable decoupling test.
