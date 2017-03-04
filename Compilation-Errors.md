@@ -16,6 +16,7 @@ These libraries are referenced by the firmware, to provide some of the required 
 
 Another issue we found is with the version of Board Definitions that comes built-in with the latest version of the Arduino IDE. The latest version of the "Arduino AVR Boards" definition (by Arduino) that successfully compiled the firmware is version "1.6.11" - none of the later versions was able to compile.
 How to downgrade your version to 1.6.11:
+
 1. Go to Tools > Boards > Board Manager.
 2. Click on the "Arduino AVR Boards" block.
 3. On the left bottom, a "Select Version" dropdown will appear, use that and select "1.6.11"
